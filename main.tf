@@ -19,7 +19,7 @@ resource "aws_subnet" "main_subnet" {
 # 4. 建立一台 EC2
 resource "aws_instance" "web" {
   ami                    = "ami-09ebacdc178ae23b7" # 這裡要換成該區域可用的 AMI ID
-  instance_type          = "t2.micro"
+  instance_type          = "t3.micro"
   subnet_id              = aws_subnet.main_subnet.id
 }
 
